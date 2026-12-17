@@ -16,6 +16,7 @@
         <dict>
             <key>blocking_applications</key>
             <array>
+                <string>Ekahau AI Pro (Classic).app</string>
                 <string>Ekahau AI Pro.app</string>
                 <string>Ekahau Pro.app</string>
             </array>
@@ -36,6 +37,10 @@
 
 if [[ -d "/Applications/Ekahau Pro.app" ]]; then
     /bin/rm -rf "/Applications/Ekahau Pro.app"
+fi
+
+if [[ -d "/Applications/Ekahau AI Pro.app" ]]; then
+    /bin/rm -rf "/Applications/Ekahau AI Pro.app"
 fi
 </string>
             <key>unattended_install</key>
